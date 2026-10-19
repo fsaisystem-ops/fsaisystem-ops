@@ -55,6 +55,16 @@
   <img src="./clients/red-emblem.png" width="120" alt="Cliente">
 </p>
 
+<p align="center">
+  <img src="./clients/executar.png" width="120" alt="Executar">
+  &nbsp;&nbsp;&nbsp;
+  <img src="./clients/hooked.png" width="120" alt="Hooked">
+  &nbsp;&nbsp;&nbsp;
+  <img src="./clients/novaquota.png" width="120" alt="NovaQuota">
+  &nbsp;&nbsp;&nbsp;
+  <img src="./clients/sta.png" width="120" alt="STA">
+</p>
+
 ## `> github_activity`
 
 <div align="center">
