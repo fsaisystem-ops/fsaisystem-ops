@@ -44,12 +44,12 @@
     <rect x="28" y="121" width="944" height="38" rx="8" fill="#00E5FF" fill-opacity="0.045" stroke="#00E5FF" stroke-opacity="0.18"/>
     <text x="48" y="146" fill="#00E5FF" filter="url(#cyanGlow)">blue_team</text>
     <text x="252" y="146" fill="#7C3AED">::</text>
-    <text x="292" y="146" fill="#FFFFFF">monitoramento • detecção • resposta • hardening</text>
+    <text x="292" y="146" fill="#FFFFFF">monitoramento • detecção • resposta • hardening • devsecops</text>
 
     <rect x="28" y="166" width="944" height="38" rx="8" fill="#FF1744" fill-opacity="0.045" stroke="#FF1744" stroke-opacity="0.22"/>
     <text x="48" y="191" fill="#FF375F" filter="url(#pinkGlow)">red_team</text>
     <text x="252" y="191" fill="#7C3AED">::</text>
-    <text x="292" y="191" fill="#FFFFFF">simulação de ataques • vulnerabilidades • validação</text>
+    <text x="292" y="191" fill="#FFFFFF">simulação de ataques • vulnerabilidades • blackbox • validação</text>
 
     <rect x="28" y="211" width="944" height="38" rx="8" fill="#7C3AED" fill-opacity="0.055" stroke="#A855F7" stroke-opacity="0.22"/>
     <text x="48" y="236" fill="#A855F7">secure_by_design</text>
@@ -64,6 +64,6 @@
     <rect x="28" y="301" width="944" height="38" rx="8" fill="#FF2BD6" fill-opacity="0.065" stroke="#FF2BD6" stroke-opacity="0.35"/>
     <text x="48" y="326" fill="#FF2BD6" filter="url(#pinkGlow)">ai_security</text>
     <text x="252" y="326" fill="#7C3AED">::</text>
-    <text x="292" y="326" fill="#FFFFFF">soluções de segurança com inteligência artificial</text>
+    <text x="292" y="326" fill="#FFFFFF">segurança ofensiva e defensiva com inteligência artificial</text>
   </g>
 </svg>

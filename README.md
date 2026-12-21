@@ -20,7 +20,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,fastapi,go,vue,tailwind,azure,linux,postgres,mongodb,redis,git,github,bash&theme=dark&perline=7" alt="Stack tecnológica" />
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,go,vue,tailwind,azure,gcp,cloudflare,linux,postgres,mongodb,redis,git,github,bash&theme=dark&perline=8" alt="Stack tecnológica" />
 
 </div>
 
