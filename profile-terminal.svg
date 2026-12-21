@@ -32,11 +32,11 @@
     <text x="45" y="160" fill="#00E5FF">experience:</text>
     <text x="230" y="160" fill="#FFFFFF">14 anos</text>
     <text x="45" y="195" fill="#00E5FF">formação:</text>
-    <text x="230" y="195" fill="#FFFFFF">Eng. de Computação • Cientista da Computação</text>
+    <text x="230" y="195" fill="#FFFFFF">Bacharel: Eng. de Computação • Ciência da Computação</text>
     <text x="230" y="220" fill="#FFFFFF">Técnico em Automação Industrial</text>
-    <text x="230" y="245" fill="#FFFFFF">Pós em Eng. de Dados • Pós em Banco de Dados</text>
-    <text x="45" y="285" fill="#00E5FF">mestrado:</text>
-    <text x="230" y="285" fill="#FF2BD6" filter="url(#glow)">Engenharia Industrial (em andamento)</text>
+    <text x="45" y="260" fill="#00E5FF">pós:</text>
+    <text x="230" y="260" fill="#FFFFFF">Pós em Eng. de Dados • Pós em Banco de Dados</text>
+    <text x="230" y="285" fill="#FF2BD6" filter="url(#glow)">Mestrado em Eng. Industrial (em andamento)</text>
     <text x="230" y="310" fill="#FFFFFF">foco em automação de processos industriais</text>
     <text x="45" y="350" fill="#00E5FF">focus:</text>
     <text x="230" y="350" fill="#FFFFFF">dados confiáveis • sistemas seguros • soluções escaláveis</text>
