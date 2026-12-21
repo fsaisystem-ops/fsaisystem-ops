@@ -1,4 +1,4 @@
-<svg width="1000" height="450" viewBox="0 0 1000 450" xmlns="http://www.w3.org/2000/svg">
+<svg width="1000" height="500" viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#00E5FF"/>
@@ -16,9 +16,9 @@
       </feMerge>
     </filter>
   </defs>
-  <rect width="1000" height="450" rx="18" fill="#0D1117"/>
-  <rect width="1000" height="450" rx="18" fill="url(#grid)"/>
-  <rect x="3" y="3" width="994" height="444" rx="16" fill="none" stroke="url(#border)" stroke-width="3"/>
+  <rect width="1000" height="500" rx="18" fill="#0D1117"/>
+  <rect width="1000" height="500" rx="18" fill="url(#grid)"/>
+  <rect x="3" y="3" width="994" height="494" rx="16" fill="none" stroke="url(#border)" stroke-width="3"/>
   <circle cx="32" cy="28" r="7" fill="#FF2BD6"/>
   <circle cx="56" cy="28" r="7" fill="#FFD600"/>
   <circle cx="80" cy="28" r="7" fill="#39FF14"/>
@@ -31,18 +31,22 @@
     <text x="230" y="125" fill="#FFFFFF">Engenheira de Dados &amp; Cibersegurança</text>
     <text x="45" y="160" fill="#00E5FF">experience:</text>
     <text x="230" y="160" fill="#FFFFFF">14 anos</text>
-    <text x="45" y="195" fill="#00E5FF">técnico:</text>
-    <text x="230" y="195" fill="#FFFFFF">Técnico em Automação Industrial</text>
-    <text x="45" y="230" fill="#00E5FF">formação:</text>
-    <text x="230" y="230" fill="#FFFFFF">Eng. de Computação • Ciência da Computação</text>
-    <text x="45" y="265" fill="#00E5FF">pós-grad.:</text>
-    <text x="230" y="265" fill="#FFFFFF">Pós em Eng. de Dados • Pós em Banco de Dados</text>
-    <text x="45" y="305" fill="#00E5FF">mestrado:</text>
-    <text x="230" y="305" fill="#FF2BD6" filter="url(#glow)">Engenharia Industrial (em andamento)</text>
-    <text x="230" y="330" fill="#FFFFFF">foco em automação de processos industriais</text>
-    <text x="45" y="375" fill="#00E5FF">focus:</text>
-    <text x="230" y="375" fill="#FFFFFF">dados confiáveis • sistemas seguros • soluções escaláveis</text>
-    <text x="45" y="410" fill="#00E5FF">status:</text>
-    <text x="230" y="410" fill="#39FF14" filter="url(#glow)">● ONLINE</text>
+    <rect x="28" y="180" width="944" height="40" rx="8" fill="#39FF14" fill-opacity="0.06" stroke="#39FF14" stroke-opacity="0.5"/>
+    <text x="48" y="206" fill="#39FF14" filter="url(#glow)">TÉCNICO</text>
+    <text x="230" y="206" fill="#FFFFFF">Técnico em Automação Industrial</text>
+    <rect x="28" y="230" width="944" height="40" rx="8" fill="#00E5FF" fill-opacity="0.06" stroke="#00E5FF" stroke-opacity="0.5"/>
+    <text x="48" y="256" fill="#00E5FF" filter="url(#glow)">FORMAÇÃO</text>
+    <text x="230" y="256" fill="#FFFFFF">Eng. de Computação • Ciência da Computação</text>
+    <rect x="28" y="280" width="944" height="40" rx="8" fill="#A855F7" fill-opacity="0.06" stroke="#A855F7" stroke-opacity="0.5"/>
+    <text x="48" y="306" fill="#A855F7" filter="url(#glow)">PÓS-GRAD.</text>
+    <text x="230" y="306" fill="#FFFFFF">Pós em Eng. de Dados • Pós em Banco de Dados</text>
+    <rect x="28" y="330" width="944" height="65" rx="8" fill="#FF2BD6" fill-opacity="0.06" stroke="#FF2BD6" stroke-opacity="0.5"/>
+    <text x="48" y="356" fill="#FF2BD6" filter="url(#glow)">MESTRADO</text>
+    <text x="230" y="356" fill="#FF2BD6">Engenharia Industrial (em andamento)</text>
+    <text x="230" y="381" fill="#FFFFFF">foco em automação de processos industriais</text>
+    <text x="45" y="435" fill="#00E5FF">focus:</text>
+    <text x="230" y="435" fill="#FFFFFF">dados confiáveis • sistemas seguros • soluções escaláveis</text>
+    <text x="45" y="470" fill="#00E5FF">status:</text>
+    <text x="230" y="470" fill="#39FF14" filter="url(#glow)">● ONLINE</text>
   </g>
 </svg>
